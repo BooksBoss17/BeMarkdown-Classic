@@ -1,5 +1,7 @@
 # BeMarkdown 0.3.0
 
+项目作者（GitHub 账号）：[BooksBoss17](https://github.com/BooksBoss17)
+
 One installed wheel serves MCP, managed CLI and validation.
 Use python -m bemarkdown convert INPUT --mcp-root MCP --output-root OUTPUT --json.
 The Python library remains the same low-level implementation; production CLI and MCP use the persistent manager.

@@ -3,6 +3,7 @@ requires = ["setuptools>=69"]
 build-backend = "setuptools.build_meta"
 
 [project]
+authors = [{name = "BooksBoss17"}]
 name = "bemarkdown"
 version = "0.3.0+classic.2"
 description = "Deterministic DOCX and frozen-production PDF to Markdown pipeline"
@@ -18,6 +19,9 @@ dependencies = [
   "Pillow>=12,<13",
   "PyMuPDF==1.27.2.3",
 ]
+
+[project.urls]
+"作者 GitHub 账号" = "https://github.com/BooksBoss17"
 
 [project.optional-dependencies]
 dev = ["pytest>=8,<9", "ruff>=0.12,<1"]

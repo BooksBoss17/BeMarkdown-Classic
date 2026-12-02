@@ -31,7 +31,7 @@ def verified_payload(tool):
     return manifest
 
 def parse_args(argv=None):
-    p=argparse.ArgumentParser()
+    p=argparse.ArgumentParser(epilog="项目作者（GitHub 账号）：BooksBoss17")
     for name in ('source','output-root','mcp-root'):p.add_argument('--'+name,required=True)
     p.add_argument('--batch-source',action='append',default=[])
     p.add_argument('--layout-batch-size',type=int,choices=range(1,5),default=1)

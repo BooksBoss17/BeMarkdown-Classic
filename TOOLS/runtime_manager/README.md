@@ -1,5 +1,7 @@
 # MCP 运行管理与资源预算
 
+项目作者（GitHub 账号）：[BooksBoss17](https://github.com/BooksBoss17)
+
 状态：候选实现说明；以发布报告中的安装验证结果为准。
 
 ## 日常使用

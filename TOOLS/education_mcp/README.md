@@ -1,5 +1,7 @@
 # Education Knowledge Base MCP adapter
 
+项目作者（GitHub 账号）：[BooksBoss17](https://github.com/BooksBoss17)
+
 ## Standalone image input (development)
 
 `bemarkdown_convert(source="C:\\input\\page.png")` now accepts PNG, JPEG,

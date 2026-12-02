@@ -24,6 +24,7 @@ import zipfile
 from urllib.parse import unquote
 
 VERSION = "0.5.4"
+AUTHOR_GITHUB_LOGIN = "BooksBoss17"
 RASTER_SUFFIXES = frozenset({'.png', '.jpg', '.jpeg', '.webp', '.bmp', '.tif', '.tiff'})
 HANDOFF = runpy.run_path(str(Path(__file__).with_name("review_handoff.py")))
 SEMANTIC = runpy.run_path(str(Path(__file__).with_name("semantic_review.py")))
@@ -191,7 +192,7 @@ class Service:
             # Task execution still uses the unchanged fail-closed admission.
             host_ram_policy=dict(supported=False,status="DEVICE_OBSERVATION_UNAVAILABLE",
                                  reason=f"{type(error).__name__}: {error}")
-        return dict(host_memory_policy=host_ram_policy, server_version=VERSION, workspace=str(self.workspace), output_root=str(self.output),
+        return dict(host_memory_policy=host_ram_policy, server_version=VERSION, author_github_login=AUTHOR_GITHUB_LOGIN, workspace=str(self.workspace), output_root=str(self.output),
                     workspace_check=self.workspace_manager.inspect(),
                     models_root=str(self.mcp_root / "MODELS"), python=str(self.python),
                     engine_release=json.loads((self.mcp_root/"TOOLS/bemarkdown/ROUTE_MANIFEST.json").read_text(encoding="utf-8"))["release_id"], tool_version=manifest.get("tool_version", manifest.get("version")), wheel_sha256=manifest["wheel"]["sha256"],
@@ -712,7 +713,9 @@ def serve(service, incoming=sys.stdin, outgoing=sys.stdout):
                 if version not in ("2024-11-05", "2025-03-26", "2025-06-18", "2025-11-25"):
                     version = "2024-11-05"
                 result = dict(protocolVersion=version, capabilities={"tools": {}},
-                              serverInfo={"name": "education-knowledge-base", "version": VERSION})
+                              serverInfo={"name": "education-knowledge-base", "version": VERSION,
+                                              "description": f"项目作者（GitHub 账号）：{AUTHOR_GITHUB_LOGIN}",
+                                              "websiteUrl": f"https://github.com/{AUTHOR_GITHUB_LOGIN}/BeMarkdown-Classic"})
                 check = service.workspace_manager.inspect()
                 result['instructions'] = (
                     'Only image-capable models are supported. Before conversion, source review or textbook organization, '

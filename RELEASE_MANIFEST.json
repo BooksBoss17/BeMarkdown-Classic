@@ -220,8 +220,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "29cd739284d1d7729a4a5ce216b286075ef2ed1622c30af36328f0b0dfd90895",
-      "bytes": 4249
+      "sha256": "2bb05d42537d3b7212f66efa84869eef63536438e980f4b0adb687507073bda9",
+      "bytes": 4332
     },
     {
       "path": "scripts/download_retention_model.py",
@@ -315,8 +315,8 @@
     },
     {
       "path": "SOURCE/bemarkdown/pyproject.toml",
-      "sha256": "c41d390ac5c3df94fcc71fc60b2e9a9db4099337367a88f3ef337b718e79ae19",
-      "bytes": 1285
+      "sha256": "e5a47957d4775e1e4cb7a356a242f0bdda852f57bf425ace93025efbf7d4516f",
+      "bytes": 1398
     },
     {
       "path": "SOURCE/bemarkdown/README.md",
@@ -2045,8 +2045,8 @@
     },
     {
       "path": "TOOLS/bemarkdown/convert.py",
-      "sha256": "4c4bcfadbcae97f08f70d70ced1dfa55ca0180da14deb3d8acf031002e4f7398",
-      "bytes": 11104
+      "sha256": "420d74f28d97f32d0b7352970999e153d58d281d5045e84e5b6e8abc81c36a1c",
+      "bytes": 11158
     },
     {
       "path": "TOOLS/bemarkdown/dist/.gitignore",
@@ -2120,8 +2120,8 @@
     },
     {
       "path": "TOOLS/bemarkdown/README.md",
-      "sha256": "397c3607335a91c9526b658eed68f41ebdc4b6caedc192eec37197a5ea8dfe6c",
-      "bytes": 406
+      "sha256": "2f68da0dad05fa687e8f6af6ea33f03ed0acfb62b09399c786192dd3d490ae3b",
+      "bytes": 489
     },
     {
       "path": "TOOLS/bemarkdown/RELEASE_MANIFEST.json",
@@ -2200,7 +2200,7 @@
     },
     {
       "path": "TOOLS/bemarkdown/ROUTE_MANIFEST.json",
-      "sha256": "5a0d14a3093beb24f68ba0c3377fd8df17fd69efa25f801dbe381a447f2c4e31",
+      "sha256": "d2411a67f96db4f9eaf55b5ae533a12f216df1c15799df097054cf684376157e",
       "bytes": 6364
     },
     {
@@ -2315,12 +2315,12 @@
     },
     {
       "path": "TOOLS/education_mcp/README.md",
-      "sha256": "b1a72678aca2f2945822b828479838f1af850b1fdd99edd8bc3eae0fa6c46669",
-      "bytes": 16757
+      "sha256": "9c56689dfb3887df08f06bfb7ef7ddf1843238ab872659bf347c6f6344efa79a",
+      "bytes": 16838
     },
     {
       "path": "TOOLS/education_mcp/RELEASE_MANIFEST.json",
-      "sha256": "fe2e81ed7662328e50ead397b4b38fd2cfe8a50b04cba53b05e3d8b7972b1b3c",
+      "sha256": "ac28771ff7e5de77a7b32d161b80750d2823b91f6f3176198e97be48027a185c",
       "bytes": 4096
     },
     {
@@ -2390,8 +2390,8 @@
     },
     {
       "path": "TOOLS/education_mcp/server.py",
-      "sha256": "0814b2e871164daec8c8def04cc07ce72f6c902cf181985973c47ce3ba42c0c0",
-      "bytes": 55700
+      "sha256": "f835b70e876abe16099a6806b17d57e3829fcd4d8098d579dd4d638707412d3c",
+      "bytes": 56025
     },
     {
       "path": "TOOLS/education_mcp/textbook_revision.py",
@@ -2445,12 +2445,12 @@
     },
     {
       "path": "TOOLS/runtime_manager/README.md",
-      "sha256": "42aaa1d3e2b2a7e6895317a93f45799fa267d1a93ca6d844065da1f9eaedd7ca",
-      "bytes": 5280
+      "sha256": "87d479b6fb5f93fdf0ca1d1db54b3df81be2103ec06fd5ea1c7967a0de4d279f",
+      "bytes": 5361
     },
     {
       "path": "TOOLS/runtime_manager/RELEASE_MANIFEST.json",
-      "sha256": "f4a7a6558a617a9e84fb0ab20b9ec803d64638fdd6109f237e8ea9d784762073",
+      "sha256": "8d7fa94abceb6d2d152eedc8847cdf4946a3663d6a5a6ba2fccd56855b76b3dc",
       "bytes": 3571
     },
     {
@@ -2460,8 +2460,8 @@
     },
     {
       "path": "TOOLS/runtime_manager/src/ekb_model_runtime/cli.py",
-      "sha256": "488836318a6829087c40c0599cbb887c6c4dbe9e4ffac8a2bee6610cfde301f4",
-      "bytes": 844
+      "sha256": "7915eb268d2b158105bc69e02ecea67b3d13f28819e5dd9e15b72492e1934fbe",
+      "bytes": 900
     },
     {
       "path": "TOOLS/runtime_manager/src/ekb_model_runtime/doctor.py",

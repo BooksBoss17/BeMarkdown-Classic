@@ -1,5 +1,7 @@
 # BeMarkdown Classic
 
+项目作者（GitHub 账号）：[BooksBoss17](https://github.com/BooksBoss17)
+
 完整旧线路的独立开源工具，基于正式安装 BeMarkdown 0.3.0+sm120.2。它保留 PDF、DOCX、图片转换、三模型文字识别、公式与表格、图片筛选、资源调度及审查交接。未合入新的 V3 + OvisOCR3 视觉串行候选。
 
 ## 完整流程
